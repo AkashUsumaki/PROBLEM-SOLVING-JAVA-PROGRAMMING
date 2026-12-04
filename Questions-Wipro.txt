@@ -1,0 +1,218 @@
+Wipro Coding Questions and Programming
+Question 1
+Alex works at a clothing store. There is a large pile of socks that must be paired by color for sale. Given an array of integers representing the color of each sock, determine how many pairs of socks with matching colors there are.
+For example, there are n=7 socks with colors ar = {1,2,1,2,1,3,2}. There is one pair of color 1 and one of color 2. There are three odd socks left, one of each color. The number of pairs is 2.
+Function Description
+Complete the sockMerchant function in the editor below. It must return an integer representing the number of matching pairs of socks that are available.
+sockMerchant has the following parameter(s):
+             n: the number of socks in the pile
+             ar: the colors of each sock
+Input Format
+            The first line contains an integer n, the number of socks represented in ar.
+            The second line contains n space-separated integers describing the colors ar[i] of the socks in the pile.
+Constraints
+             1 <= n <= 100
+             1 <= ar[i] <= 100 & 0 <= i < n
+Output Format
+             Return the total number of matching pairs of socks that Alex can sell.
+Sample Input
+9
+             10 20 20 10 10 30 50 10 20
+Sample Output
+             3
+Explanation
+Alex can match 3 pairs of socks i.e 10-10, 10-10, 20-20 while the left out socks are 50, 60, 20
+
+Question 2
+Gary is an avid hiker. He tracks his hikes meticulously, paying close attention to small details like topography. During his last hike, he took exactly n steps. For every step he took, he noted if it was an uphill or a downhill step. Gary’s hikes start and end at sea level. We define the following terms:
+•	A mountain is a non-empty sequence of consecutive steps above sea level, starting with a step up from sea level and ending with a step down to sea level.
+•	A valley is a non-empty sequence of consecutive steps below sea level, starting with a step down from sea level and ending with a step up to sea level.
+Given Gary’s sequence of up and down steps during his last hike, find and print the number of valleys he walked through.
+Input Format
+The first line contains an integer, , denoting the number of steps in Gary’s hike.
+The second line contains a single string of characters. Each character belongs to {U, D} (where U indicates a step up and D indicates a step down), and the i(th) cin the string describes Gary’s i(th) step during the hike.
+Constraints
+•	2 <= N <= 10^6
+Output Format
+Print a single integer denoting the number of valleys Gary walked through during his hike.
+Sample Input
+8
+UDDDUDUU 
+Sample Output
+1
+Explanation
+If we represent _ as sea level, a step up as / , and a step down as \ , Gary’s hike can be drawn as:
+_/\      _
+    \    /
+     \/\/
+
+Question 3
+A left rotation operation on an array shifts each of the array’s elements unit to the left. For example, if 2 left rotations are performed on array [1, 2, 3, 4, 5], then the array would become [3, 4, 5, 1, 2].
+Given an array of integers and a number, , perform left rotations on the array. Return the updated array to be printed as a single line of space-separated integers.
+Function Description
+Complete the function rotLeft in the editor below. It should return the resulting array of integers.
+rotLeft has the following parameter(s):
+•	An array of integers .
+•	An integer , the number of rotations.
+Input Format
+The first line contains two space-separated integers and , the size of and the number of left rotations you must perform.
+The second line contains space-separated integers a[i].
+Constraints
+•	1 <= n <= 10^5
+•	1 <= d <= n
+•	1 <= a[i] <= 10^8
+Output Format
+Print a single line of space-separated integers denoting the final state of the array after performing d left rotations.
+Sample Input
+5 4
+1 2 3 4 5
+Sample Output
+5 1 2 3 4
+Explanation
+When we perform d=4 left rotations, the array undergoes the following sequence of changes:
+[1,2,3,4,5] → [2,3,4,5,1] → [3,4,5,1,2] → [4,5,1,2,3] → [5,1,2,3,4]
+Test Case : 1
+Input (stdin)
+•	5 4
+•	1 2 3 4 5
+Expected Output
+•	5 1 2 3 4
+Test Case : 2
+Input (stdin)
+•	20 10
+•	41 73 89 7 10 1 59 58 84 77 77 97 58 1 86 58 26 10 86 51
+Expected Output
+•	77 97 58 1 86 58 26 10 86 51 41 73 89 7 10 1 59 58 84 77
+
+Question 4
+Ques: Given a 2D array, print it in spiral form. See the following examples.
+NOTE:-  Please comment down the code in other languages as well below .
+Input:
+        1    2   3   4
+        5    6   7   8
+        9   10  11  12
+        13  14  15  16
+Output: 
+1 2 3 4 8 12 16 15 14 13 9 5 6 7 11 10 
+Input:
+        1   2   3   4  5   6
+        7   8   9  10  11  12
+        13  14  15 16  17  18
+Output: 
+1 2 3 4 5 6 12 18 17 16 15 14 13 7 8 9 10 11
+
+Question 5
+Ques: A Pythagorean triplet is a set of three integers a, b and c such that a2 + b2 = c2. Given a limit, generate all Pythagorean Triples with values smaller than given limit.
+Input : limit = 20
+Output : 3 4 5
+         8 6 10
+         5 12 13
+         15 8 17
+         12 16 20
+A Simple Solution is to generate these triplets smaller than given limit using three nested loop. For every triplet, check if Pythagorean condition is true, if true, then print the triplet. Time complexity of this solution is O(limit3) where ‘limit’ is given limit.
+An Efficient Solution can print all triplets in O(k) time where k is number of triplets printed. The idea is to use square sum relation of Pythagorean triplet, i.e., addition of squares of a and b is equal to square of c, we can write these number in terms of m and n such that,
+       a = m2 - n2
+       b = 2 * m * n
+       c  = m2 + n2
+because,
+       a2 = m4 + n4 – 2 * m2 * n2
+       b2 = 4 * m2 * n2
+       c2 = m4 + n4 + 2* m2 * n2
+We can see that a2 + b2 = c2, so instead of iterating for a, b and c we can iterate for m and n and can generate these triplets
+
+Question 6
+Ques: Print a given matrix in spiral form.
+Given a 2D array, print it in spiral form. See the following examples.
+Please comment down the code in other languages as well below –
+Input:
+        1    2   3   4
+        5    6   7   8
+        9   10  11  12
+        13  14  15  16
+Output: 
+1 2 3 4 8 12 16 15 14 13 9 5 6 7 11 10 
+
+
+Input:
+        1   2   3   4  5   6
+        7   8   9  10  11  12
+        13  14  15 16  17  18
+Output: 
+1 2 3 4 5 6 12 18 17 16 15 14 13 7 8 9 10 11
+
+Question 7
+After JEE Mains, some students got admission into an engineering college. Now there is a class consisting of such n students, and the HOD came to say it is time to select the class monitor. But He never gets all of them at one time. So he brought a register, every time he gets someone with less rank than the previous time he cut the name and wrote the name of the student and the rank.
+For a given number of ranks he gets each time, you have to predict how many names are cut in the list.
+Constraints:
+Number of Visiting<=10^9
+ranks <=10000
+Input Format:
+Number of Visiting N in their first line
+N space separated ranks the HOD gets each time
+Output Format:
+Number of ranks cut in the list
+Sample Input:
+6
+4 3 7 2 6 1
+Sample Output:
+3
+
+Question 8
+Every decimal number can be changed into its binary form. Suppose your computer has it’s own CoronaVirus, that eats binary digits from the right side of a number. Suppose a virus has 6 spikes, it will eat up 6 LSB binary digits in your numbers.
+You will have a bunch of numbers, and your machine will have a virus with n spikes, you have to calculate what will be the final situation of the final numbers.
+Input Format:
+First line, a single Integer N
+Second line N space separated integers of the bunch of values as array V
+Third line a single integer n, the number of spikes in Corona for Computer
+Output Format:
+Single N space separated integers denoting the final situation with the array v.
+Sample Input:
+5
+1 2 3 4 5
+2
+Output:
+0 0 0 1 1
+Explanation:
+5 is 101 in binary, when you cut the last two binary digits, its 1.
+
+Question 9
+Arnab has given me a challenge. I have to calculate the number of numbers which are less than a certain value n, and have exactly k set bits in its binary form. As you are a Prepster like me, help me write a code that will take input for n and k and give the expected output.
+Constraints :
+1<=n<=10000
+1<=k<=10
+Input Format :
+First line containing n and k space separated
+Output Format :
+Number of numbers present in a single line
+Sample Input:
+7 2
+Sample Output:
+3
+Explanation:
+11,110,101 -> These three numbers.
+
+Question 10
+Ratul made a linked list, a list made of n nodes, where every node has two variables, the velocity and the mass of a particle.
+Since all the particles have the velocity in the same direction, find the total momentum of the entity made by the particles from the linked list.
+Constraints :
+1<=n<=10000
+1<=m,v<=100
+Input format:
+First line containing n, number of nodes
+Then n lines containing the mass and the velocity space separated.
+Output Format:
+Single integer denoting the momentum
+Sample Input:
+4
+1 3
+2 4
+2 3
+4 5
+Sample Output:
+37
+
+
+
+
+
+
