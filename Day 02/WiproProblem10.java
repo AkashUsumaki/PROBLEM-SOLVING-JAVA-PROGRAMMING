@@ -10,8 +10,7 @@ public class WiproProblem10 {
         for(int j=0;j<2;j++){
             arr[i][j] = sc.nextInt();
         }
-    }
-                                                        //MOMENTUM = VELOCITY*MASS
+    }                                                   //MOMENTUM = VELOCITY*MASS
     int sum =0;                                         //SUM OF MOMENTUM
     for(int i=0;i<=n-1;i++){
         int mul = 1;
@@ -20,12 +19,7 @@ public class WiproProblem10 {
         }
          sum += mul; 
     }
-
     System.out.println("The total Momentum:" + sum);
-
-
-
-
 sc.close();    
     }
 }
