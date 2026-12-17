@@ -1,0 +1,49 @@
+Q1. University Student Registration System
+A university needs to maintain the total number of students registered across all departments. Whenever a new student object is created, the total registration count must increase automatically. Each student should also maintain an individual student ID and name. The university administration should be able to retrieve the total number of registered students without creating a student object.
+Write a Java program to implement this system. Create at least four student objects and display each student's details along with the total number of registrations.
+
+
+Q2. Bank Account Management System
+A bank maintains a common annual interest rate applicable to all savings accounts. Initially, the interest rate is set to 6%. However, the bank may revise the interest rate, and the revised rate must be reflected in all existing and newly created accounts. Each account should maintain its own account number and balance. The bank should also provide a facility to calculate the interest for a given account without requiring an additional account object.
+Write a Java program to implement the above requirements. Demonstrate how changing the common interest rate affects multiple accounts.
+
+
+Q3. Employee Payroll Management
+An organization needs to generate a unique employee ID automatically whenever a new employee joins. The first employee ID should start from 1001, and subsequent IDs should be generated sequentially. Each employee should have an individual name and salary. The organization must also maintain the total number of employees and provide a facility to display the total employee count without accessing any particular employee object.
+Write a Java program to implement the employee management system. Create at least five employees and display their IDs, names, salaries, and the total employee count.
+
+
+Q4. Application Configuration Management
+A software application requires certain configuration values, such as application name, version number, and maximum allowed user sessions. These values must be available throughout the application and initialized only once when the class is loaded. The application should display these details whenever requested. Users should also be able to check whether the application supports a particular version without creating an object of the configuration class.
+Write a Java program to implement the application configuration system. Ensure that the initialization and access requirements are properly handled.
+
+
+Q5. Online Shopping Cart System
+An online shopping application maintains the total number of products added to carts by all customers. Each customer has an individual cart containing the number of products added by that customer. Whenever a product is added to any customer's cart, the overall product count must be updated. The application should also provide a facility to display the total number of products added across all customers without referring to a particular customer object.
+Write a Java program to implement this scenario. Create multiple customer objects, add products to their carts, and display individual cart details and the overall product count.
+
+
+Q6. Electricity Billing System
+An electricity board maintains a common price per unit of electricity consumed. Initially, the price is ₹5.50 per unit. Every consumer has an individual consumer number and electricity consumption in units. The electricity board may revise the price per unit, and the revised price must be applicable to all consumers. The system must also provide a facility to calculate the bill amount for any given number of units without creating a consumer object.
+Write a Java program to implement this billing system. Create multiple consumer objects, modify the electricity rate, and demonstrate the updated bill calculations.
+
+
+Q7. Vehicle Rental Management System
+A vehicle rental company needs to maintain the total number of vehicles registered in its rental system. Every vehicle has an individual registration number and vehicle type. The total vehicle count should be updated automatically whenever a new vehicle is registered. The company also requires a unique facility to compare whether two vehicle objects belong to the same vehicle category without depending on a particular vehicle object.
+Write a Java program to implement this system. Create different vehicle objects and demonstrate the vehicle registration count and category comparison.
+
+
+Q8. Library Management System
+A library application needs to maintain the total number of books available in its collection. Each book has an individual ISBN, title, and author. Whenever a new book is added to the collection, the overall book count must be updated automatically. The library also requires an initial message to be displayed when its book management system is first accessed, indicating that the system is ready for operation. The total book count should be accessible without creating a book object.
+Write a Java program to implement the library management system. Add multiple books and demonstrate the required operations.
+
+
+Q9. Login Security Management System
+An organization maintains a common maximum login attempt limit of three attempts for all users. Each user has an individual username and login attempt count. Whenever a user enters an incorrect password, the individual attempt count must increase. Once the limit is reached, the user's account should be locked. The organization should also provide a common facility to verify whether a user account is eligible for another login attempt. The initial security policy must be loaded before any user operations are performed.
+Write a Java program to implement this login security system. Demonstrate the login process for at least three users, including successful login, incorrect password, and account locking.
+
+
+Q10. Product Inventory Management System
+A retail store maintains a common tax percentage applicable to all products. Each product has an individual product ID, name, and price. The tax percentage should be initialized to 18% when the inventory management system is first loaded. The store manager may revise the tax percentage, and all products must use the revised percentage when calculating their final prices. The application should also provide a facility to calculate the final price of any product price without creating a product object.
+Write a Java program to implement the inventory management system. Create multiple product objects, change the tax percentage, and demonstrate the final price calculations before and after the revision.
+
