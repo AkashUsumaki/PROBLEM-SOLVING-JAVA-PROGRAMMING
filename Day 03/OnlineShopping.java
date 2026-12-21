@@ -19,7 +19,7 @@ class Product {
 }
 
 // Child Class 1
-class ElectronicProduct extends Product {
+class ElectronicProduct extends ProductStatic {
     int warrantyMonths;
     String brand;
 

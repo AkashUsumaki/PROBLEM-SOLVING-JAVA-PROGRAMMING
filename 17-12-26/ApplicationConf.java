@@ -1,21 +1,14 @@
-
 class AppConfiguration {
-
-    // Static variables
     static String appName;
     static String version;
     static int maxSessions;
-
-    // Static block
     static {
         appName = "Akash Application";
         version = "2.0";
         maxSessions = 100;
-
         System.out.println("Configuration Initialized!");
     }
 
-    // Display configuration details
     static void displayConfiguration() {
 
         System.out.println("Application Name: " + appName);
@@ -23,7 +16,6 @@ class AppConfiguration {
         System.out.println("Maximum Sessions: " + maxSessions);
     }
 
-    // Check supported version
     static void checkVersion(String requestedVersion) {
 
         if (version.equals(requestedVersion)) {

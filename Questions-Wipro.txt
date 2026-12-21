@@ -23,6 +23,8 @@ Sample Output
 Explanation
 Alex can match 3 pairs of socks i.e 10-10, 10-10, 20-20 while the left out socks are 50, 60, 20
 
+
+
 Question 2
 Gary is an avid hiker. He tracks his hikes meticulously, paying close attention to small details like topography. During his last hike, he took exactly n steps. For every step he took, he noted if it was an uphill or a downhill step. Gary’s hikes start and end at sea level. We define the following terms:
 •	A mountain is a non-empty sequence of consecutive steps above sea level, starting with a step up from sea level and ending with a step down to sea level.
@@ -45,6 +47,8 @@ If we represent _ as sea level, a step up as / , and a step down as \ , Gary’s
 _/\      _
     \    /
      \/\/
+
+
 
 Question 3
 A left rotation operation on an array shifts each of the array’s elements unit to the left. For example, if 2 left rotations are performed on array [1, 2, 3, 4, 5], then the array would become [3, 4, 5, 1, 2].
@@ -84,6 +88,8 @@ Input (stdin)
 Expected Output
 •	77 97 58 1 86 58 26 10 86 51 41 73 89 7 10 1 59 58 84 77
 
+
+
 Question 4
 Ques: Given a 2D array, print it in spiral form. See the following examples.
 NOTE:-  Please comment down the code in other languages as well below .
@@ -100,6 +106,8 @@ Input:
         13  14  15 16  17  18
 Output: 
 1 2 3 4 5 6 12 18 17 16 15 14 13 7 8 9 10 11
+
+
 
 Question 5
 Ques: A Pythagorean triplet is a set of three integers a, b and c such that a2 + b2 = c2. Given a limit, generate all Pythagorean Triples with values smaller than given limit.
@@ -119,6 +127,8 @@ because,
        b2 = 4 * m2 * n2
        c2 = m4 + n4 + 2* m2 * n2
 We can see that a2 + b2 = c2, so instead of iterating for a, b and c we can iterate for m and n and can generate these triplets
+
+
 
 Question 6
 Ques: Print a given matrix in spiral form.
@@ -140,6 +150,8 @@ Input:
 Output: 
 1 2 3 4 5 6 12 18 17 16 15 14 13 7 8 9 10 11
 
+
+
 Question 7
 After JEE Mains, some students got admission into an engineering college. Now there is a class consisting of such n students, and the HOD came to say it is time to select the class monitor. But He never gets all of them at one time. So he brought a register, every time he gets someone with less rank than the previous time he cut the name and wrote the name of the student and the rank.
 For a given number of ranks he gets each time, you have to predict how many names are cut in the list.
@@ -156,6 +168,8 @@ Sample Input:
 4 3 7 2 6 1
 Sample Output:
 3
+
+
 
 Question 8
 Every decimal number can be changed into its binary form. Suppose your computer has it’s own CoronaVirus, that eats binary digits from the right side of a number. Suppose a virus has 6 spikes, it will eat up 6 LSB binary digits in your numbers.
@@ -175,6 +189,8 @@ Output:
 Explanation:
 5 is 101 in binary, when you cut the last two binary digits, its 1.
 
+
+
 Question 9
 Arnab has given me a challenge. I have to calculate the number of numbers which are less than a certain value n, and have exactly k set bits in its binary form. As you are a Prepster like me, help me write a code that will take input for n and k and give the expected output.
 Constraints :
@@ -190,6 +206,8 @@ Sample Output:
 3
 Explanation:
 11,110,101 -> These three numbers.
+
+
 
 Question 10
 Ratul made a linked list, a list made of n nodes, where every node has two variables, the velocity and the mass of a particle.
