@@ -28,12 +28,10 @@ class NavigationModule extends RobotModule {
         this.destination = destination;
     }
 
-    @Override
     public void initialize() {
         System.out.println("Initializing GPS, IMU sensors, and path-planning map...");
     }
 
-    @Override
     public void executeOperation() {
         System.out.println("Calculating optimal route and navigating toward: " + destination);
     }
@@ -48,12 +46,11 @@ class ObjectDetectionModule extends RobotModule {
         this.detectionRangeMeters = detectionRangeMeters;
     }
 
-    @Override
+    
     public void initialize() {
         System.out.println("Loading computer vision model and calibrating cameras...");
     }
 
-    @Override
     public void executeOperation() {
         System.out.println("Scanning environment within " + detectionRangeMeters + " meters for objects.");
     }
@@ -68,12 +65,10 @@ class ObstacleAvoidanceModule extends RobotModule {
         this.safeDistanceMeters = safeDistanceMeters;
     }
 
-    @Override
     public void initialize() {
         System.out.println("Activating LiDAR and ultrasonic proximity sensors...");
     }
 
-    @Override
     public void executeOperation() {
         System.out.println("Monitoring surroundings and maintaining safe clearance of " + safeDistanceMeters + " meters.");
     }
